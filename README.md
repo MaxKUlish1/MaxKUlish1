@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there 👋, I'm Max.
 
-<!--
-**MaxKUlish1/MaxKUlish1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a freelance developer specializing in Python automation, scripting, and hardware-software integration. I solve technical bottlenecks so you don't have to.
 
-Here are some ideas to get you started:
+**🔥 What I do best:**
+* **Automation & Bots:** Custom Telegram/Crypto bots (like automated Binance exchanges), web scraping, and API integrations.
+* **Hardware Integration & Embedded:** Setting up environments on ARM architectures (Raspberry Pi/Jetson Nano), integrating Computer Vision (Ultralytics), and calibrating custom hardware (3D printers, C++).
+* **Deep Python Debugging:** Fixing complex low-level language issues (e.g., bytecode/opcode mapping in Python 3.12+).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🛠 Tech Stack:**
+`Python` | `C/C++` | `Linux (Debian/Antix)` | `OpenCV/Ultralytics` | `API & Web Scraping`
+
+📫 **Looking for a developer?** Let's talk.
+Drop me a message on Telegram: [@Mx_idea](https://t.me/Mx_idea)
